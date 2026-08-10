@@ -1,9 +1,9 @@
 function Navbar() {
   return (
     <header className="navbar">
-      <div className="logo">
+      <a href="#home" className="logo">
         <span className="accent">Iris</span> Duym
-      </div>
+      </a>
 
       <nav>
         <a href="#home">Home</a>
