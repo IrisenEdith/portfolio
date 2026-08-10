@@ -51,17 +51,23 @@ function Hero() {
 </div> {/* <-- hero-content wordt hier afgesloten */}
 
 <div className="hero-image">
-    <img
-        className="hero-person"
-        src={heroImage}
-        srcSet={`${heroImageMobile} 680w, ${heroImage} 1120w`}
-        sizes="(max-width: 900px) 340px, 560px"
-        alt={profile.name}
-        width="1120"
-        height="1680"
-        fetchpriority="high"
-        decoding="async"
-    />
+    <div className="photo-box">
+        <img
+            className="hero-person"
+            src={heroImage}
+            srcSet={`${heroImageMobile} 680w, ${heroImage} 1120w`}
+            sizes="(max-width: 900px) 340px, 560px"
+            alt={profile.name}
+            width="1120"
+            height="1680"
+            fetchpriority="high"
+            decoding="async"
+        />
+        <span className="box-flap box-flap-top"></span>
+        <span className="box-flap box-flap-right"></span>
+        <span className="box-flap box-flap-bottom"></span>
+        <span className="box-flap box-flap-left"></span>
+    </div>
 </div>
 
 </section>
