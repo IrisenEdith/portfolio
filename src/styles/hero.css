@@ -460,29 +460,80 @@
 .scan-frame{
     position:relative;
     display:inline-block;
-    margin-top:56px;
+    margin-top:76px;
+    margin-left:36px;
 }
 
 .cpu-chip{
     position:absolute;
-    top:-56px;
-    left:50%;
-    transform:translateX(-50%);
+    top:-72px;
+    left:-36px;
 
-    width:56px;
-    height:56px;
+    width:72px;
+    height:72px;
 
     color:#60A5FA;
+    z-index:7;
 
     filter:drop-shadow(0 0 6px rgba(96,165,250,.5));
 
-    animation:chipPulse 1.8s ease-in-out .5s 1;
+    animation:chipPulse 1s ease-in-out 1.05s 1;
 }
 
 .cpu-chip svg{
     width:100%;
     height:100%;
 }
+
+.connector-beam{
+    position:absolute;
+    top:-24px;
+    left:-2px;
+
+    width:46px;
+    height:3px;
+
+    transform-origin:left center;
+    transform:rotate(28deg) scaleX(0);
+
+    background:linear-gradient(90deg, #60A5FA, #ffffff);
+
+    box-shadow:
+        0 0 10px 2px rgba(96,165,250,.85),
+        0 0 22px 6px rgba(37,99,235,.4);
+
+    z-index:6;
+    pointer-events:none;
+    opacity:0;
+
+    animation:connectorFire .5s ease-out 1.25s 1;
+}
+
+.photo-frame{
+    position:relative;
+    display:inline-block;
+    line-height:0;
+
+    border:1px solid rgba(96,165,250,.35);
+    border-radius:14px;
+
+    box-shadow:0 0 0 6px rgba(9,9,11,.6);
+}
+
+.frame-corner{
+    position:absolute;
+    width:22px;
+    height:22px;
+    z-index:8;
+
+    border:2px solid #60A5FA;
+    filter:drop-shadow(0 0 5px rgba(96,165,250,.7));
+}
+
+.corner-tl{ top:-2px; left:-2px; border-right:none; border-bottom:none; border-radius:6px 0 0 0; }
+.corner-tr{ top:-2px; right:-2px; border-left:none; border-bottom:none; border-radius:0 6px 0 0; }
+.corner-bl{ bottom:-2px; left:-2px; border-right:none; border-top:none; border-radius:0 0 0 6px; }
+.corner-br{ bottom:-2px; right:-2px; border-left:none; border-top:none; border-radius:0 0 6px 0; }
 
 .scan-beam{
     position:absolute;
@@ -507,18 +558,25 @@
     z-index:6;
     pointer-events:none;
 
-    animation:beamMove 1.8s linear .5s 1;
+    animation:beamMove 1.8s linear 1.75s 1;
 }
 
 .hero-person{
     clip-path:inset(0 0 100% 0);
-    animation:scanReveal 1.8s linear .5s 1 forwards;
+    animation:scanReveal 1.8s linear 1.75s 1 forwards;
 }
 
 @keyframes chipPulse{
     0%{ filter:drop-shadow(0 0 4px rgba(96,165,250,.35)); }
-    50%{ filter:drop-shadow(0 0 16px rgba(96,165,250,.9)); }
-    100%{ filter:drop-shadow(0 0 4px rgba(96,165,250,.35)); }
+    50%{ filter:drop-shadow(0 0 20px rgba(96,165,250,1)); }
+    100%{ filter:drop-shadow(0 0 8px rgba(96,165,250,.6)); }
+}
+
+@keyframes connectorFire{
+    0%{ transform:rotate(28deg) scaleX(0); opacity:0; }
+    30%{ opacity:1; }
+    70%{ transform:rotate(28deg) scaleX(1); opacity:1; }
+    100%{ transform:rotate(28deg) scaleX(1); opacity:0; }
 }
 
 @keyframes beamMove{
