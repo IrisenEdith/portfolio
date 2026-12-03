@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://iris-duym-portfolio.netlify.app/sitemap.xml
+Sitemap: https://portfolio.irisduym.be/sitemap.xml
