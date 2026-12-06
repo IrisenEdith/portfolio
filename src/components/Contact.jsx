@@ -26,13 +26,6 @@ function Contact() {
           </div>
 
           <div className="contact-item">
-            <span>📱</span>
-            <a href="tel:+32476284847">
-              +32 476 28 48 47
-            </a>
-          </div>
-
-          <div className="contact-item">
             <span>📍</span>
             <p>Diepenbeek, België</p>
           </div>
@@ -46,26 +39,6 @@ function Contact() {
             href="mailto:duym.iris@gmail.com"
           >
             Stuur mij een e-mail
-          </a>
-
-          <a
-            className="secondary-button"
-            href="/Iris%20Duym%20CV.pdf"
-            download="Iris Duym CV.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Download mijn CV
-          </a>
-
-          <a
-            className="secondary-button"
-            href="/Iris%20Duym%20motivatiebrief.pdf"
-            download="Iris Duym motivatiebrief.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Download mijn motivatiebrief
           </a>
 
         </div>

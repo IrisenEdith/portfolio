@@ -10,8 +10,6 @@ export const profile = {
 
   email: "duym.iris@gmail.com",
 
-  phone: "+32 476 28 48 47",
-
   location: "Diepenbeek, België",
 
   website: "https://ifixit-be.netlify.app"
