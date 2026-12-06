@@ -26,13 +26,6 @@ function Contact() {
           </div>
 
           <div className="contact-item">
-            <span>📱</span>
-            <a href="tel:+32476284847">
-              +32 476 28 48 47
-            </a>
-          </div>
-
-          <div className="contact-item">
             <span>📍</span>
             <p>Diepenbeek, België</p>
           </div>
